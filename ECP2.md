@@ -2,7 +2,7 @@ Arquitecto del proyecto: Bei Chu
 
 Nuestro objetivo es crear la Release 1.0 en una semana con un proyecto ya desarrollado y realizar los siguientes amplicaciones del mismo. Vamos a crear el branch de cada uno para realizar las mejoras y despúes de hacer la prueba, haz merge en el branch develop por favor.
 
-Feature01(Point-limites): Añadir un método a la clase Point para que las coordenadas(x,y,z) tengan que ser entre 0-100.
+[Feature01(Point-limites)](https://github.com/carlos-cb/SpaiEcp2BeiChu/issues/1): Añadir un método a la clase Point para que las coordenadas(x,y,z) tengan que ser entre 0-100.
 
 Feature02(Point-cambio y z): Añadir un método a la clase Point que sirva para poder modificar las coordenadas de un punto y añadir una tercera coordenada (z) y hacer todos los métodos con z.
 
